@@ -1,0 +1,2 @@
+# Werhere
+Python öğreniyorum
