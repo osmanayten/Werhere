@@ -1,0 +1,11 @@
+filmler=[]
+film_1 = input("En sevdiginiz birinci filmi yazınız : ")
+film_2 = input("En sevdiginiz ikinci filmi yazınız : ")
+film_3 = input("En sevdiginiz ücüncü filmi yazınız : ")
+filmler.append(film_1)
+filmler.append(film_2)  
+filmler.append(film_3)
+print(filmler)
+print(len(filmler))
+print(filmler[0])
+print(filmler[-1])
